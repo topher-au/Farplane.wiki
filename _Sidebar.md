@@ -1,5 +1,5 @@
 #### Farplane Wiki
-* Introduction
+* [[Introduction]]
 
 #### Using Farplane
 
@@ -8,6 +8,6 @@
 * [[Final Fantasy X-2]]
 
 #### Mod Scripting
-* How it works
-* What it can do
-* Where to begin
+* [[How it works|mods-how]]
+* [[What it can do|mods-what]]
+* [[Where to begin|mods-where]]
