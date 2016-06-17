@@ -1,5 +1,0 @@
-[[Farplane Wiki]]
-[[Getting Started]]
-[[Final Fantasy X]]
-[[Final Fantasy X-2]]
-[[Mod Scripting]]
