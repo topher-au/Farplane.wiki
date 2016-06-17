@@ -8,6 +8,6 @@
 * [[Final Fantasy X-2]]
 
 #### Mod Scripting
-* [[How it works|mods-how]]
-* [[What it can do|mods-what]]
-* [[Where to begin|mods-where]]
+* [[How it works|Mod-Scripting-How-It-Works]]
+* [[What it can do|Mod-Scripting-What-It-Can-Do]]
+* [[Where to begin|Mod-Scripting-Where-To-Begin]]
