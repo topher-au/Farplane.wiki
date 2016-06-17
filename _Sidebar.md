@@ -1,5 +1,5 @@
 #### Farplane Wiki
-* [[Introduction]]
+* [[Introduction|home]]
 
 #### Using Farplane
 
